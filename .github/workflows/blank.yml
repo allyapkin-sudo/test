@@ -1,0 +1,3 @@
+When: Issue is added to project
+      And: Milestone is set
+      Then: Set status column to "To Do" 
